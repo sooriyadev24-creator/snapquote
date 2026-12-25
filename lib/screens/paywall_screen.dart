@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import '../models.dart';
+import '../native_bridge.dart';
 import '../theme.dart';
 
 /// Paywall structured directly from 2026 RevenueCat SOSA & Adapty SOIS data:
@@ -224,8 +225,17 @@ class _PaywallScreenState extends State<PaywallScreen> {
                 ),
                 const SizedBox(height: 4),
                 Text(
-                  'Bought via UPI, Razorpay, or direct web? Enter it below.',
+                  'Pay ₹199/mo or ₹1,499/yr via Razorpay, email your receipt to sooriyadev24@gmail.com, and enter your key below.',
                   style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant),
+                ),
+                const SizedBox(height: 10),
+                OutlinedButton.icon(
+                  style: OutlinedButton.styleFrom(
+                    minimumSize: const Size.fromHeight(44),
+                  ),
+                  onPressed: () => NativeBridge.openUrl('https://razorpay.me/@sooriyapragash'),
+                  icon: const Icon(Icons.open_in_new_rounded, size: 18),
+                  label: const Text('Pay via Razorpay (UPI / Card)'),
                 ),
                 const SizedBox(height: 10),
                 Row(
