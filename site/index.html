@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SnapQuote — 30-Second Voice-to-Quote & Invoice App for Android</title>
+  <link rel="icon" type="image/png" href="icon.png" />
+  <meta name="description" content="Speak a job, send a branded PDF quote or GST invoice on WhatsApp in 30 seconds. Built for solo electricians, plumbers, AC techs, cleaners, and freelancers." />
+  <style>
+    :root {
+      --bg: #f6f8f7;
+      --card: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --border: #e2e8e6;
+      --brand: #0f766e;
+      --brand-dark: #0d5e58;
+      --amber: #d97706;
+      --soft: #f0fdfa;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+    }
+    .wrap { max-width: 1020px; margin: 0 auto; padding: 0 20px; }
+    nav {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 18px 0; border-bottom: 1px solid var(--border);
+    }
+    .logo { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 19px; color: var(--brand); text-decoration: none; }
+    .logo-badge {
+      width: 36px; height: 36px; border-radius: 10px; background: var(--brand);
+      color: #fff; display: grid; place-items: center; font-weight: 800; font-size: 14px;
+    }
+    .hero { padding: 56px 0 42px; text-align: center; }
+    .pill {
+      display: inline-block; padding: 5px 12px; border-radius: 999px;
+      background: var(--soft); border: 1px solid #99f6e4; color: var(--brand);
+      font-size: 12px; font-weight: 700; margin-bottom: 16px;
+    }
+    h1 { font-size: clamp(32px, 5vw, 52px); line-height: 1.1; letter-spacing: -0.02em; margin-bottom: 16px; }
+    .lead { max-width: 620px; margin: 0 auto 28px; color: var(--muted); font-size: 17px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 14px 26px; border-radius: 12px; font-weight: 700; font-size: 15px;
+      text-decoration: none; transition: opacity .15s;
+    }
+    .btn:hover { opacity: .92; }
+    .btn-primary { background: var(--brand); color: #fff; }
+    .btn-secondary { background: var(--card); color: var(--ink); border: 1px solid var(--border); }
+    .sub-note { font-size: 12px; color: var(--muted); margin-top: 12px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; margin: 40px 0; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 22px;
+    }
+    .card h3 { font-size: 16px; margin-bottom: 6px; }
+    .card p { font-size: 14px; color: var(--muted); }
+    .pricing-section { padding: 36px 0 56px; }
+    .pricing-section h2 { text-align: center; font-size: 28px; margin-bottom: 8px; }
+    .pricing-section .sub { text-align: center; color: var(--muted); font-size: 14px; margin-bottom: 28px; }
+    .price-card { position: relative; }
+    .price-card.featured { border: 2px solid var(--brand); background: var(--soft); }
+    .tag {
+      position: absolute; top: -11px; right: 16px; background: var(--amber); color: #fff;
+      font-size: 11px; font-weight: 800; padding: 3px 10px; border-radius: 999px;
+    }
+    .price { font-size: 32px; font-weight: 800; margin: 8px 0; }
+    .price span { font-size: 14px; color: var(--muted); font-weight: 500; }
+    ul { list-style: none; margin: 14px 0 18px; font-size: 14px; }
+    li { padding: 4px 0; }
+    li::before { content: "✓ "; color: var(--brand); font-weight: 800; }
+    footer {
+      border-top: 1px solid var(--border); padding: 24px 0 40px; text-align: center;
+      font-size: 13px; color: var(--muted);
+    }
+    footer a { color: var(--brand); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="logo" href="#">
+        <span class="logo-badge">SQ</span>
+        SnapQuote
+      </a>
+      <a class="btn btn-primary" style="padding:9px 16px;font-size:13px;" href="#download">Download APK</a>
+    </nav>
+
+    <section class="hero" id="download">
+      <span class="pill">ANDROID APP • OFFLINE-FIRST • ZERO ADS</span>
+      <h1>Speak the Job.<br/>Send the Quote in 30 Seconds.</h1>
+      <p class="lead">
+        Built for solo electricians, plumbers, AC techs, cleaners, and freelancers.
+        Turn voice notes into branded PDF quotes, GST/VAT invoices, and 1-tap WhatsApp payment reminders right from your phone.
+      </p>
+      <div class="cta-row">
+        <!-- Replace href with your GitHub Release .apk link (e.g. https://github.com/YOU/snapquote/releases/latest/download/app-release.apk) -->
+        <a class="btn btn-primary" href="https://github.com/sooriyadev24-creator/snapquote/releases/latest/download/app-release.apk">
+          Download Free Android APK
+        </a>
+        <a class="btn btn-secondary" href="#pricing">View Pro Plans</a>
+      </div>
+      <p class="sub-note">Free for your first 3 documents • Works offline • Also publishable free on PhonePe Appstore &amp; Samsung Galaxy Store</p>
+    </section>
+
+    <div class="grid">
+      <div class="card">
+        <h3>30-Second Voice Builder</h3>
+        <p>Say <em>"Quote AC deep clean ₹1800 + gas refill ₹900 for Rahul 18% GST"</em> — SnapQuote builds line items, tax, and due date automatically.</p>
+      </div>
+      <div class="card">
+        <h3>Branded PDF Invoices</h3>
+        <p>Export crisp, print-ready PDF quotes and invoices with your business name, UPI ID, or payment link embedded.</p>
+      </div>
+      <div class="card">
+        <h3>1-Tap WhatsApp Chasers</h3>
+        <p>Send polite Day 3, Day 7, and Day 14 overdue payment reminders straight to your client's WhatsApp.</p>
+      </div>
+      <div class="card">
+        <h3>Client Book &amp; Rate Card</h3>
+        <p>Save repeat clients and standard service rates offline so every future quote takes seconds.</p>
+      </div>
+    </div>
+
+    <section class="pricing-section" id="pricing">
+      <h2>1 Won Job Pays for the Entire Year</h2>
+      <p class="sub">Zero store commission — pay directly via UPI, card, or global checkout and paste your license key inside the app.</p>
+      <div class="grid">
+        <div class="card price-card">
+          <h3>Free Starter</h3>
+          <div class="price">₹0 <span>/ forever</span></div>
+          <ul>
+            <li>Up to 3 quotes or invoices</li>
+            <li>Voice-to-quote parser</li>
+            <li>Branded PDF export</li>
+            <li>WhatsApp sharing</li>
+          </ul>
+          <a class="btn btn-secondary" style="width:100%;" href="#download">Start Free</a>
+        </div>
+
+        <div class="card price-card featured">
+          <span class="tag">BEST VALUE</span>
+          <h3>Pro Annual (India / Global)</h3>
+          <div class="price">₹1,499 <span>/ yr &nbsp;($79.99 global)</span></div>
+          <ul>
+            <li>Unlimited quotes &amp; invoices</li>
+            <li>Day 3 / 7 / 14 overdue chasers</li>
+            <li>Multi-currency + GST/VAT</li>
+            <li>Saved Client Book &amp; Rate Card</li>
+          </ul>
+          <!-- Replace with your free Razorpay Payment Link, Stripe Payment Link, or Lemon Squeezy link -->
+          <a class="btn btn-primary" style="width:100%;" href="https://rzp.io/l/YOUR_ANNUAL_LINK">Unlock Pro Annual</a>
+        </div>
+
+        <div class="card price-card">
+          <h3>Pro Monthly</h3>
+          <div class="price">₹199 <span>/ mo &nbsp;($19.99 global)</span></div>
+          <ul>
+            <li>Everything in Pro Annual</li>
+            <li>Cancel anytime</li>
+            <li>Zero upfront risk</li>
+            <li>Instant license key unlock</li>
+          </ul>
+          <a class="btn btn-secondary" style="width:100%;" href="https://rzp.io/l/YOUR_MONTHLY_LINK">Get Pro Monthly</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>SnapQuote • <a href="privacy_policy.html">Privacy Policy</a> • Built for solo trades &amp; freelancers</p>
+    </footer>
+  </div>
+</body>
+</html>
